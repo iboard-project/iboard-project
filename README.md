@@ -12,6 +12,7 @@
 ## [Development of management systems using artificial intelligence systems and machine learning methods for boards of directors (presentation)](https://www.researchgate.net/publication/395305391_Development_of_management_systems_using_artificial_intelligence_systems_and_machine_learning_methods_for_boards_of_directors_presentation)
 ## [Development of Management Systems Using Artificial Intelligence and Machine Learning Methods for Boards of Directors (preprint)](https://www.researchgate.net/publication/395527963_Development_of_Management_Systems_Using_Artificial_Intelligence_and_Machine_Learning_Methods_for_Boards_of_Directors_preprint)
 ## [Modeling of Autonomous Artificial Intelligence Systems for Corporate Management](https://link.springer.com/chapter/10.1007/978-3-032-24784-1_26)
+## [Autonomous AI Systems for Corporate Governance: A Framework Bridging Computational Law, Operational Context, and Multi-level Oversight](https://link.springer.com/chapter/10.1007/978-3-032-43720-4_4)
 <!--
 **iboard-project/iboard-project** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
